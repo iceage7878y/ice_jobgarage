@@ -10,7 +10,7 @@ Krypteringen bruges kun som beskyttelse efter tidligere misbrug og ulovlig vider
 ---
 
 ## 🆓 Gratis på Tebex
-👉 Download her: https://store.tt-scripts.dk/
+👉 Download her: https://webshop.nrstudio.dk/
 
 ---
 
