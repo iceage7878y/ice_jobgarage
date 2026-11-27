@@ -1,33 +1,36 @@
 # ice_jobgarage
-**FiveM – ESX & Standalone**
+**FiveM jobgarage — ESX · QBox · QBCore · Standalone**
 
-## 📌 Description
-`ice_jobgarage` is a job-based garage system for FiveM, compatible with **ESX** and **standalone** servers.
+## 📌 Beskrivelse
+`ice_jobgarage` er en jobbaseret garage til FiveM. Spillere med det rigtige job åbner garagen, vælger et køretøj i en overskuelig UI og får det spawnet med unik nummerplade, nøgler og valgfri GPS-blip.
 
-The script core is **encrypted**, while **all configuration files remain fully open and editable**.  
-Encryption is used solely for protection after previous misuse and unauthorized redistribution.
-
----
-
-## 🆓 Free on Tebex
-This resource has been **moved to Tebex** and is now **100% FREE**.
-
-👉 Download it here:  
-https://store.tt-scripts.dk/
-
-Using Tebex ensures:
-- Safe distribution
-- Proper version control
-- Easier updates and support
+Scriptets kerne er **krypteret**, mens **alle config-, sprog- og bridge-filer er åbne og kan redigeres**.
+Krypteringen bruges kun som beskyttelse efter tidligere misbrug og ulovlig videredistribution.
 
 ---
 
-## 🔐 Encryption Notice
-- Core files are encrypted
-- All config files are fully editable
-- Encryption is for protection only – not to restrict usage
+## 🆓 Gratis på Tebex
+👉 Download her: https://store.tt-scripts.dk/
 
-If you need support, please contact me directly.
+---
+
+## 🎨 Tre layouts
+Vælg layout pr. garage med `Layout = 'list' | 'grid' | 'compact'`, eller sæt en standard med `Config.UI.Layout`.
+
+| List | Grid | Compact |
+|:---:|:---:|:---:|
+| <img src="docs/layout-list.webp" width="260"> | <img src="docs/layout-grid.webp" width="360"> | <img src="docs/layout-compact.webp" width="240"> |
+| Rækker med lille billede | Store kort med fart, acceleration og håndtering | Tætte rækker uden billeder |
+
+```lua
+police = {
+    Label  = 'Politi Garage',
+    Layout = 'grid',
+    ...
+}
+```
+
+Læg et billede pr. køretøj i `html/img/<model>.webp` (eller `.png`) og dit eget logo som `html/img/logo.webp`.
 
 ---
 
@@ -36,41 +39,6 @@ Discord: **iceage7878y**
 
 ---
 
-## 🗺️ Blips
-This resource includes **visualz_blips**  
-Blips **cannot be disabled**
-
-GitHub:  
-https://github.com/VisualzDevelopment/visualz_blips  
-
-Full credit to **VisualzDevelopment**
-
----
-
-## 🎨 UI
-- Custom UI included
-- UI color can be changed at the **top of the style file**
-- UI made by **IceAge**
-
----
-
-## ✅ Features
-- ESX & Standalone support
-- Job-based garages
-- Fully editable config files
-- Built-in blips
-- Custom UI with color customization
-- Encrypted core for protection
-- Free via Tebex
-
----
-
 ## 📜 Credits
-- **visualz_blips** by VisualzDevelopment  
-- Script & UI by **IceAge**
-
----
-
-## 📸 UI Preview
-
-<img src="https://cdn.discordapp.com/attachments/1309232241028632577/1450998394284933161/image.png?ex=6944930f&is=6943418f&hm=b581f900295b139d73683511fb03abcbf522bc82a9c317af5a46194a30988a2c&" />
+- **visualz_blips** af [VisualzDevelopment](https://github.com/VisualzDevelopment/visualz_blips) (valgfri integration)
+- Script & UI af **IceAge**
